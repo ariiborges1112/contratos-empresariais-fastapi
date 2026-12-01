@@ -10,3 +10,4 @@ storage/backups/*
 !storage/backups/.gitkeep
 
 storage/metadata/*
+!storage/metadata/.gitkeep
