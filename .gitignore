@@ -1,4 +1,4 @@
 **/__pycache__/
-storage/logs/
-storage/documentos/
+storage/logs/*
+storage/documentos/*
 storage/backups/*
