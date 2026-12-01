@@ -8,3 +8,5 @@ storage/documentos/*
 
 storage/backups/*
 !storage/backups/.gitkeep
+
+storage/metadata/*
