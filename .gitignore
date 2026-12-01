@@ -1,4 +1,10 @@
 **/__pycache__/
+
 storage/logs/*
+!storage/logs/.gitkeep
+
 storage/documentos/*
+!storage/documentos/.gitkeep
+
 storage/backups/*
+!storage/backups/.gitkeep
